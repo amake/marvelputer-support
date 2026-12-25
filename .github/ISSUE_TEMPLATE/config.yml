@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
   - name: Private support by email
-    url: mailto:support@madlon-kay.com
+    url: https://amake.github.io/marvelputer-support/support/
     about: Contact support privately instead of posting a public issue.
